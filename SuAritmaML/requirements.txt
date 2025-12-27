@@ -1,0 +1,4 @@
+pyserial
+scikit-learn
+pandas
+numpy
